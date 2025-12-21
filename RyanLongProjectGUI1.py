@@ -4,7 +4,7 @@ from PythonProject1GUI2 import *
 from PyQt6.QtWidgets import QApplication, QWidget, QLabel
 import sys
 
-
+##Main file
 if __name__ == "__main__":
     app = QtWidgets.QApplication(sys.argv)
     dialog = QtWidgets.QDialog()
