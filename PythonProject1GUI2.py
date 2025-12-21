@@ -1,8 +1,9 @@
 from PyQt6 import QtCore, QtWidgets
 import sys
+import docstrings
 
-##I Used chatgpt to modify this code in order to make it work.
-##I also had help from a friend of mine, Ethan Funke, a graduate of UNO.
+'I Used chatgpt to modify this code in order to make it work'
+'I also had help from a friend of mine, Ethan Funke, a graduate of UNO.'
 
 class Ui_Dialog(object):
 
@@ -106,6 +107,7 @@ class Ui_Dialog(object):
             self.resultScreen.append("Isabella wins")
         else:
             self.resultScreen.append("It's a tie!")
+
 
 
 
