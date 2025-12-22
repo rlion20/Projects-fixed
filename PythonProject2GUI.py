@@ -42,7 +42,7 @@ class GUI:
         
 
     
-        return none
+        return None
 
     
     def submit_data(self):
@@ -179,7 +179,7 @@ class GUI:
 
         except ValueError:
             self.textbox.insert(0, text="Enter correct score value")
-        return none
+        return None
             
 
         
@@ -196,6 +196,7 @@ class GUI:
 
 
 ##How to add a loop to make sure the data is valid here?
+
 
 
 
