@@ -7,7 +7,13 @@ class GUI:
     names = []
     scores = []
 
-    """GUI code"""
+    """ 
+    Innit method
+    Designed to created a GUI 
+    param: self so that it can work with the class
+    param: Window, so that the gui functions
+    return: None
+    """
     def __init__(self, window):
         
         self.window = window
@@ -40,7 +46,12 @@ class GUI:
     
         return none
 
-    """GUI Program functionality code"""
+    """ 
+    submit data
+    Designed to lock in the number of times a grade must be gotten
+    param: self so that it can work with the class
+    return: None
+    """
     def submit_data(self):
         total = int(self.total_entry.get().strip())
         print(total)
@@ -49,7 +60,13 @@ class GUI:
         self.tally = total
         print(self.tally)
         return none
-        
+    """ 
+    total num
+    Designed to count the total number of scores and to turn it into a float
+    param: self so that it can work with the class
+    return: Tot
+    """
+    
     def totalNum(self):
         tot = 0
         i = 0
@@ -59,7 +76,12 @@ class GUI:
             i += 1
         return tot 
     
-        
+   """ 
+    grade calculator
+    appends the grade list with the letter grade of each of the scores inputed
+    param: self so that it can work with the class
+    return: grades
+    """     
         
     def gradeCalculator(self):
         grades = []
@@ -80,7 +102,13 @@ class GUI:
             i += 1
         return grades
             
-        
+    """ 
+    save data
+    primary function, computes the inputs of both scores and names, and then shows the results of the calculation 
+    param: self so that it can work with the class
+    return: None
+    """
+
     def save_data(self):
         
         
@@ -169,5 +197,6 @@ class GUI:
 
 
 ##How to add a loop to make sure the data is valid here?
+
 
 
