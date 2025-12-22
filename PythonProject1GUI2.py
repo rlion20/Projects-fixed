@@ -66,7 +66,7 @@ class Ui_Dialog(object):
         self.saveButton = QtWidgets.QPushButton("Save Vote", dialog)
         self.saveButton.setGeometry(160, 240, 93, 28)
         self.saveButton.clicked.connect(self.voteBuilder)
-        return none
+        return None
 
 
 
@@ -148,6 +148,7 @@ class Ui_Dialog(object):
             self.resultScreen.append("It's a tie!")
 
         return None
+
 
 
 
