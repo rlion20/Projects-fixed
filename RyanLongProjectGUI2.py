@@ -1,7 +1,8 @@
 from PythonProject2GUI import GUI
 import tkinter as tk
+import docstrings
 
-##Main File
+'main file'
 
 if __name__ == "__main__":
     window = tk.Tk()
