@@ -18,7 +18,7 @@ param: Self, so that the innit method works
 Param: dialog, so the class works
 return: none
 """
-    def setupUi(self, dialog):
+    def setupUi(self, dialog: QtWidgets.QWidget):
         ##dialog.setWindowTitle("Voting App")
         dialog.resize(400, 300)
 
@@ -78,7 +78,7 @@ return: none
             self.resultScreen.setText(f"Votes remaining: {self.tally}")
         except ValueError:
             self.resultScreen.setText("Enter a valid total number.")
-        return none
+        return None
 """
 Votebuilder
 The primary function used by the project, it's main job is to get the input values of vote and name and input them into two lists before tallying up the votes and confirming who won
@@ -139,7 +139,8 @@ return: none
         else:
             self.resultScreen.append("It's a tie!")
 
-        return none
+        return None
+
 
 
 
