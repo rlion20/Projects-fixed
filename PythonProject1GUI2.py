@@ -11,12 +11,14 @@ class Ui_Dialog(object):
         """
         Creates 3 class varriables that will be used throughout the entire code
         param: Self so that it works
+        Returns: None
+        """
         self.votes = []
         self.names = []
         self.tally = 0
-        Returns: None
+        
 
-        """
+        
 
     def setupUi(self, dialog: QtWidgets.QWidget) -> None:
         """
@@ -24,7 +26,7 @@ class Ui_Dialog(object):
         creates a gui
         param: Self, so that the innit method works
         Param: dialog, so the Class works
-        returns: None
+        Returns: None
         
         """
         ##dialog.setWindowTitle("Voting App")
@@ -127,7 +129,7 @@ class Ui_Dialog(object):
         
         counts the votes
         param: Self, so that the innit method works
-        Returns: Tuple[int, int, int](I, G, H)
+        Returns: Tuple[int, int, int](Isabella count, Genji Count, Hannah Count)
         
         """
         I = self.votes.count("1")
@@ -158,6 +160,7 @@ class Ui_Dialog(object):
             self.resultScreen.append("It's a tie!")
 
         return None
+
 
 
 
