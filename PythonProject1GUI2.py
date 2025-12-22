@@ -2,8 +2,8 @@ from PyQt6 import QtCore, QtWidgets
 import sys
 import docstrings
 
-'I Used chatgpt to modify this code in order to make it work'
-'I also had help from a friend of mine, Ethan Funke, a graduate of UNO.'
+"""I Used chatgpt to modify this code in order to make it work"""
+"""I also had help from a friend of mine, Ethan Funke, a graduate of UNO."""
 
 class Ui_Dialog(object):
 
@@ -11,7 +11,7 @@ class Ui_Dialog(object):
         self.votes = []
         self.names = []
         self.tally = 0
-' gui code'
+"""gui code"""
     def setupUi(self, dialog):
         ##dialog.setWindowTitle("Voting App")
         dialog.resize(400, 300)
@@ -57,7 +57,7 @@ class Ui_Dialog(object):
         self.saveButton.setGeometry(160, 240, 93, 28)
         self.saveButton.clicked.connect(self.voteBuilder)
         return none
-'Code for program functionality'
+"""Code for program functionality"""
     def tallyMarker(self):
         try:
             self.tally = int(self.totalEntry.text())
@@ -94,7 +94,7 @@ class Ui_Dialog(object):
         G = self.votes.count("2")
         H = self.votes.count("3")
         return I, G, H
-'Results screen'
+"""Results screen"""
     def showResults(self):
         i, g, h = self.voteCounter()
         self.resultScreen.setText(
@@ -111,6 +111,7 @@ class Ui_Dialog(object):
             self.resultScreen.append("It's a tie!")
 
         return none
+
 
 
 
