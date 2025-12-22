@@ -7,7 +7,7 @@ class GUI:
     names = []
     scores = []
 
-    'GUI code'
+    """GUI code"""
     def __init__(self, window):
         
         self.window = window
@@ -37,8 +37,10 @@ class GUI:
         self.submit_button.grid(row=4, column=1, pady=10)
         
 
-    'GUI Program functionality code'
+    
         return none
+
+    """GUI Program functionality code"""
     def submit_data(self):
         total = int(self.total_entry.get().strip())
         print(total)
@@ -47,6 +49,7 @@ class GUI:
         self.tally = total
         print(self.tally)
         return none
+        
     def totalNum(self):
         tot = 0
         i = 0
@@ -134,7 +137,7 @@ class GUI:
         
             
 
-        ##Data validation
+        """Data validation"""
         if name == "":
             name = "Anonymous"
 
@@ -166,4 +169,5 @@ class GUI:
 
 
 ##How to add a loop to make sure the data is valid here?
+
 
