@@ -11,7 +11,7 @@ class Ui_Dialog(object):
         self.votes = []
         self.names = []
         self.tally = 0
-##Gui code
+' gui code'
     def setupUi(self, dialog):
         ##dialog.setWindowTitle("Voting App")
         dialog.resize(400, 300)
@@ -56,13 +56,15 @@ class Ui_Dialog(object):
         self.saveButton = QtWidgets.QPushButton("Save Vote", dialog)
         self.saveButton.setGeometry(160, 240, 93, 28)
         self.saveButton.clicked.connect(self.voteBuilder)
-##Code for program functionality
+        return none
+'Code for program functionality'
     def tallyMarker(self):
         try:
             self.tally = int(self.totalEntry.text())
             self.resultScreen.setText(f"Votes remaining: {self.tally}")
         except ValueError:
             self.resultScreen.setText("Enter a valid total number.")
+        return none
 
     def voteBuilder(self):
         if self.tally <= 0:
@@ -74,7 +76,7 @@ class Ui_Dialog(object):
 
         if vote not in {"1", "2", "3"}:
             self.resultScreen.setText("Vote must be 1, 2, or 3.")
-            return
+            return 
 
         self.names.append(name)
         self.votes.append(vote)
@@ -92,7 +94,7 @@ class Ui_Dialog(object):
         G = self.votes.count("2")
         H = self.votes.count("3")
         return I, G, H
-##Results screen
+'Results screen'
     def showResults(self):
         i, g, h = self.voteCounter()
         self.resultScreen.setText(
@@ -107,6 +109,9 @@ class Ui_Dialog(object):
             self.resultScreen.append("Isabella wins")
         else:
             self.resultScreen.append("It's a tie!")
+
+        return none
+
 
 
 
