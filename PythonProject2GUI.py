@@ -8,11 +8,12 @@ class GUI:
     scores = []
 
    
-    def __init__(self, window: tk.Tk):
+    def __init__(self, window: tk.Tk) -> None:
         """ 
         Designed to created a GUI 
         param: self so that it can work with the class
         param: Window, so that the gui functions
+        Returns: None
         """
         self.window = window
         
@@ -45,10 +46,11 @@ class GUI:
         return None
 
     
-    def submit_data(self):
+    def submit_data(self) -> None:
         """ 
         Designed to lock in the number of times a grade must be gotten
         param: self so that it can work with the class
+        Returns: None
         """
         total = int(self.total_entry.get().strip())
         print(total)
@@ -59,11 +61,12 @@ class GUI:
         return None
     
     
-    def totalNum(self):
+    def totalNum(self) -> float:
         """ 
         
         Designed to count the total number of scores and to turn it into a float
         param: self so that it can work with the class
+        Returns: float (Total number of scores)
         
         """
         tot = 0
@@ -76,11 +79,12 @@ class GUI:
     
    
         
-    def gradeCalculator(self):
+    def gradeCalculator(self) -> list[str]:
         """ 
         
         appends the grade list with the letter grade of each of the scores inputed
         param: self so that it can work with the class
+        Returns: list[str](Grade values for each score)
         
         """     
         grades = []
@@ -102,11 +106,12 @@ class GUI:
         return grades
             
    
-    def save_data(self):
+    def save_data(self) -> None:
         """ 
         
         primary function, computes the inputs of both scores and names, and then shows the results of the calculation 
         param: self so that it can work with the class
+        Returns: None
         
         """
 
@@ -196,6 +201,7 @@ class GUI:
 
 
 ##How to add a loop to make sure the data is valid here?
+
 
 
 
