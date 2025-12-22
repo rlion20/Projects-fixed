@@ -7,20 +7,24 @@ import docstrings
 
 class Ui_Dialog(object):
 
-    def __init__(self):
+    def __init__(self) -> None:
         """
         Creates 3 class varriables that will be used throughout the entire code
         param: Self so that it works
         self.votes = []
         self.names = []
         self.tally = 0
+        Returns: None
 
-    def setupUi(self, dialog: QtWidgets.QWidget):
+        """
+
+    def setupUi(self, dialog: QtWidgets.QWidget) -> None:
         """
         
         creates a gui
         param: Self, so that the innit method works
         Param: dialog, so the Class works
+        returns: None
         
         """
         ##dialog.setWindowTitle("Voting App")
@@ -71,11 +75,12 @@ class Ui_Dialog(object):
 
 
 
-    def tallyMarker(self):
+    def tallyMarker(self) -> None:
         """
         
         keeps a tally of how many times the button must be pressed
         param: Self, so that the innit method works
+        Returns: None
         
         """
         try:
@@ -85,11 +90,14 @@ class Ui_Dialog(object):
             self.resultScreen.setText("Enter a valid total number.")
         return None
 
-    def voteBuilder(self):
+    def voteBuilder(self) -> None:
+
+        
         """
         
         The primary function used by the project, it's main job is to get the input values of vote and name and input them into two lists before tallying up the votes and confirming who won
         param: Self, so that the innit method works
+        Returns: None
         
         """
         if self.tally <= 0:
@@ -114,11 +122,12 @@ class Ui_Dialog(object):
         if self.tally == 0:
             self.showResults()
 
-    def voteCounter(self):
+    def voteCounter(self) -> tuple[int, int, int]:
         """
         
         counts the votes
         param: Self, so that the innit method works
+        Returns: Tuple[int, int, int](I, G, H)
         
         """
         I = self.votes.count("1")
@@ -126,11 +135,12 @@ class Ui_Dialog(object):
         H = self.votes.count("3")
         return I, G, H
 
-    def showResults(self):
+    def showResults(self) -> None:
         """
         
         outputs the results to the results screen 
         param: Self, so that the innit method works
+        Returns: None
         
         """
         i, g, h = self.voteCounter()
@@ -148,6 +158,7 @@ class Ui_Dialog(object):
             self.resultScreen.append("It's a tie!")
 
         return None
+
 
 
 
