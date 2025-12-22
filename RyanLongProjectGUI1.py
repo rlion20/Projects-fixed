@@ -5,7 +5,7 @@ from PyQt6.QtWidgets import QApplication, QWidget, QLabel
 import sys
 import docstrings
 
-'Main file'
+"""Main file"""
 if __name__ == "__main__":
     app = QtWidgets.QApplication(sys.argv)
     dialog = QtWidgets.QDialog()
