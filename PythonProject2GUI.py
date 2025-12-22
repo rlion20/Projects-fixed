@@ -12,7 +12,7 @@ class GUI:
         """ 
         Designed to created a GUI 
         param: self so that it can work with the class
-        param: Window, so that the gui functions
+        param: window, so that the gui functions
         Returns: None
         """
         self.window = window
@@ -201,6 +201,7 @@ class GUI:
 
 
 ##How to add a loop to make sure the data is valid here?
+
 
 
 
