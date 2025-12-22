@@ -11,7 +11,13 @@ class Ui_Dialog(object):
         self.votes = []
         self.names = []
         self.tally = 0
-"""gui code"""
+"""
+GUI code
+creates a gui
+param: Self, so that the innit method works
+Param: dialog, so the class works
+return: none
+"""
     def setupUi(self, dialog):
         ##dialog.setWindowTitle("Voting App")
         dialog.resize(400, 300)
@@ -58,6 +64,14 @@ class Ui_Dialog(object):
         self.saveButton.clicked.connect(self.voteBuilder)
         return none
 """Code for program functionality"""
+
+
+"""
+Tallymarker
+keeps a tally of how many times the button must be pressed
+param: Self, so that the innit method works
+return: none
+"""
     def tallyMarker(self):
         try:
             self.tally = int(self.totalEntry.text())
@@ -65,7 +79,12 @@ class Ui_Dialog(object):
         except ValueError:
             self.resultScreen.setText("Enter a valid total number.")
         return none
-
+"""
+Votebuilder
+The primary function used by the project, it's main job is to get the input values of vote and name and input them into two lists before tallying up the votes and confirming who won
+param: Self, so that the innit method works
+return: none
+"""
     def voteBuilder(self):
         if self.tally <= 0:
             self.showResults()
@@ -88,13 +107,23 @@ class Ui_Dialog(object):
 
         if self.tally == 0:
             self.showResults()
-
+"""
+vote counter
+counts the votes
+param: Self, so that the innit method works
+return: I, G, and H
+"""
     def voteCounter(self):
         I = self.votes.count("1")
         G = self.votes.count("2")
         H = self.votes.count("3")
         return I, G, H
-"""Results screen"""
+"""
+Show Results
+outputs the results to the results screen 
+param: Self, so that the innit method works
+return: none
+"""
     def showResults(self):
         i, g, h = self.voteCounter()
         self.resultScreen.setText(
@@ -111,6 +140,7 @@ class Ui_Dialog(object):
             self.resultScreen.append("It's a tie!")
 
         return none
+
 
 
 
