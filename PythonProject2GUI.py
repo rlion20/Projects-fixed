@@ -14,7 +14,7 @@ class GUI:
     param: Window, so that the gui functions
     return: None
     """
-    def __init__(self, window):
+    def __init__(self, window: tk.Tk):
         
         self.window = window
         
@@ -197,6 +197,7 @@ class GUI:
 
 
 ##How to add a loop to make sure the data is valid here?
+
 
 
 
