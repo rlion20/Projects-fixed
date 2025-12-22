@@ -2,23 +2,27 @@ from PyQt6 import QtCore, QtWidgets
 import sys
 import docstrings
 
-"""I Used chatgpt to modify this code in order to make it work"""
-"""I also had help from a friend of mine, Ethan Funke, a graduate of UNO."""
+##I Used chatgpt to modify this code in order to make it work
+##I also had help from a friend of mine, Ethan Funke, a graduate of UNO.
 
 class Ui_Dialog(object):
 
     def __init__(self):
+        """
+        Creates 3 class varriables that will be used throughout the entire code
+        param: Self so that it works
         self.votes = []
         self.names = []
         self.tally = 0
-"""
-GUI code
-creates a gui
-param: Self, so that the innit method works
-Param: dialog, so the class works
-return: none
-"""
+
     def setupUi(self, dialog: QtWidgets.QWidget):
+        """
+        
+        creates a gui
+        param: Self, so that the innit method works
+        Param: dialog, so the Class works
+        
+        """
         ##dialog.setWindowTitle("Voting App")
         dialog.resize(400, 300)
 
@@ -63,29 +67,31 @@ return: none
         self.saveButton.setGeometry(160, 240, 93, 28)
         self.saveButton.clicked.connect(self.voteBuilder)
         return none
-"""Code for program functionality"""
 
 
-"""
-Tallymarker
-keeps a tally of how many times the button must be pressed
-param: Self, so that the innit method works
-return: none
-"""
+
+
     def tallyMarker(self):
+        """
+        
+        keeps a tally of how many times the button must be pressed
+        param: Self, so that the innit method works
+        
+        """
         try:
             self.tally = int(self.totalEntry.text())
             self.resultScreen.setText(f"Votes remaining: {self.tally}")
         except ValueError:
             self.resultScreen.setText("Enter a valid total number.")
         return None
-"""
-Votebuilder
-The primary function used by the project, it's main job is to get the input values of vote and name and input them into two lists before tallying up the votes and confirming who won
-param: Self, so that the innit method works
-return: none
-"""
+
     def voteBuilder(self):
+        """
+        
+        The primary function used by the project, it's main job is to get the input values of vote and name and input them into two lists before tallying up the votes and confirming who won
+        param: Self, so that the innit method works
+        
+        """
         if self.tally <= 0:
             self.showResults()
             return
@@ -107,24 +113,26 @@ return: none
 
         if self.tally == 0:
             self.showResults()
-"""
-vote counter
-counts the votes
-param: Self, so that the innit method works
-return: I, G, and H
-"""
+
     def voteCounter(self):
+        """
+        
+        counts the votes
+        param: Self, so that the innit method works
+        
+        """
         I = self.votes.count("1")
         G = self.votes.count("2")
         H = self.votes.count("3")
         return I, G, H
-"""
-Show Results
-outputs the results to the results screen 
-param: Self, so that the innit method works
-return: none
-"""
+
     def showResults(self):
+        """
+        
+        outputs the results to the results screen 
+        param: Self, so that the innit method works
+        
+        """
         i, g, h = self.voteCounter()
         self.resultScreen.setText(
             f"Isabella: {i}\nGenji: {g}\nHannah: {h}\n"
@@ -140,6 +148,7 @@ return: none
             self.resultScreen.append("It's a tie!")
 
         return None
+
 
 
 
